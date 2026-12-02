@@ -46,7 +46,8 @@
     "2117022101404096435:banked:available",
     "2120999993079451919:banked:announced",
     "2121007235465577607:banked:available",
-    "2125832350203148130:banked:available"
+    "2125832350203148130:banked:available",
+    "2127647342405054646:reset_done:observed"
   ],
   "rules_version": 2
 }
